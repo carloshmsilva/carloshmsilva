@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Carlos Henrique! 👋
 
-<!--
-**carloshmsilva/carloshmsilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Tecnologia da Informação no SENAC**, em transição de carreira e focado em **Infraestrutura de Redes** e **Desenvolvimento Web**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+
+- 🎓 Cursando **TI no SENAC** e em transição de carreira para a área tech.
+- 🛠️ Estudando Infraestrutura de Redes, Montagem e Manutenção de Computadores.
+- 💻 Praticando Lógica de Programação, HTML, CSS e JavaScript.
+- 📍 São Paulo, Brasil.
+
+---
+
+### 🛠️ Tecnologias e Estudos
+
+- **Redes & Infra:** Redes de Computadores | Suporte Técnico | Hardware
+- **Desenvolvimento:** HTML5 | CSS | JavaScript |  GitHub
+
+---
+
+### 📫 Contato
+
+- **E-mail:** carloshenriquemoura70@gmail.com
